@@ -13,7 +13,7 @@ Curated list of Ukrainian natural language processing (NLP) resources (corpora, 
 ### Monolingual
 
 * [mC4](https://github.com/allenai/allennlp/discussions/5056) ⚠️ Archived — filtered CommonCrawl again, 196GB of Ukrainian text.
-* [Brown-UK](https://github.com/brown-uk/corpus) ⭐ 122 | 🐛 4 | 🌐 Groovy | 📅 2026-09-21 — carefully curated corpus of modern Ukrainian language with dismabiguated tokens, 1 million words
+* [Brown-UK](https://github.com/brown-uk/corpus) ⭐ 122 | 🐛 4 | 🌐 Groovy | 📅 2026-12-28 — carefully curated corpus of modern Ukrainian language with dismabiguated tokens, 1 million words
 * [Ukrainian Twitter corpus](https://github.com/saganoren/ukr-twi-corpus) ⭐ 16 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2019-07-04 - Ukrainian Twitter corpus for toxic text detection.
 * [Ukrainian forums](https://github.com/khrystyna-skopyk/ukr_spell_check/blob/master/data/scraped.txt) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2017-06-30 — 250k sentences scraped from forums.
 * [Kobza](https://huggingface.co/datasets/Goader/kobza) — around 1.3TB of uncompressed text, 60 billion tokens across 97 million documents, deduplicated compilation of CulturaX, Fineweb 2, HPLT 2.0, Ukrainian News and UberText 2.0.
@@ -27,8 +27,8 @@ Curated list of Ukrainian natural language processing (NLP) resources (corpora, 
 
 ### Parallel
 
-* [Tatoeba MT Challenge data sets](https://github.com/Helsinki-NLP/Tatoeba-Challenge/) ⭐ 858 | 🐛 12 | 🌐 Makefile | 📅 2026-11-14
-* [Back-translated monolingual Wiki data](https://github.com/Helsinki-NLP/Tatoeba-Challenge/blob/master/data/Backtranslations.md) ⭐ 858 | 🐛 12 | 🌐 Makefile | 📅 2026-11-14
+* [Tatoeba MT Challenge data sets](https://github.com/Helsinki-NLP/Tatoeba-Challenge/) ⭐ 860 | 🐛 12 | 🌐 Makefile | 📅 2026-12-29
+* [Back-translated monolingual Wiki data](https://github.com/Helsinki-NLP/Tatoeba-Challenge/blob/master/data/Backtranslations.md) ⭐ 860 | 🐛 12 | 🌐 Makefile | 📅 2026-12-29
 * [OPUS](https://opus.nlpl.eu/)
 * [Polish-Ukrainian Parallel Corpus](https://clarin-pl.eu/dspace/handle/11321/535)
 * [Wiki Edits](https://huggingface.co/datasets/osyvokon/wiki-edits-uk) — 5M sentence edits extracted from the Ukrainian Wikipedia revision history.
@@ -51,9 +51,9 @@ See [Helsinki-NLP/UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) ⭐ 
 
 ### Dictionaries
 
-* [ВЕСУМ](https://github.com/brown-uk/dict_uk) ⭐ 640 | 🐛 39 | 🌐 Groovy | 📅 2026-11-09 — POS tag dictionary. Can generate a list of all word forms valid for spelling.
+* [ВЕСУМ](https://github.com/brown-uk/dict_uk) ⭐ 640 | 🐛 38 | 🌐 Groovy | 📅 2026-12-29 — POS tag dictionary. Can generate a list of all word forms valid for spelling.
 * [Tonal dictionary](https://github.com/lang-uk/tone-dict-uk) ⭐ 46 | 🐛 1 | 🌐 Common Lisp | 📅 2016-09-26
-* [Word stress dictionary](https://github.com/lang-uk/ukrainian-word-stress-dictionary) ⭐ 25 | 🐛 3 | 📅 2024-09-29 — word stress for 2.7M word forms. See [ukrainian-word-stress](https://github.com/lang-uk/ukrainian-word-stress) ⭐ 66 | 🐛 1 | 🌐 Python | 📅 2026-07-20
+* [Word stress dictionary](https://github.com/lang-uk/ukrainian-word-stress-dictionary) ⭐ 28 | 🐛 3 | 📅 2024-09-29 — word stress for 2.7M word forms. See [ukrainian-word-stress](https://github.com/lang-uk/ukrainian-word-stress) ⭐ 69 | 🐛 2 | 🌐 Python | 📅 2026-07-20
 * [obscene-ukr](https://github.com/saganoren/obscene-ukr) ⭐ 24 | 🐛 0 | 📅 2025-05-15 — profanity dictionary
 * [Heteronyms](https://github.com/lang-uk/ukrainian-heteronyms-dictionary) ⭐ 5 | 🐛 0 | 📅 2022-07-12 — words that share the same spelling but have different meaning/pronunciation.
 * [Abbreviations](https://github.com/lang-uk/ukrainian-abbreviations-dictionary) ⭐ 5 | 🐛 0 | 📅 2022-01-18 — map abbreviation to expansion
@@ -65,9 +65,9 @@ See [Helsinki-NLP/UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) ⭐ 
 
 ## 2. Tools
 
-* [pymorphy2](https://github.com/kmike/pymorphy2) ⭐ 1,176 | 🐛 86 | 🌐 Python | 📅 2024-06-26 + [pymorphy2-dicts-uk](https://pypi.org/project/pymorphy2-dicts-uk/) — POS tagger and lemmatizer
-* [NLP-Cube](https://github.com/adobe/NLP-Cube) ⭐ 564 | 🐛 4 | 🌐 HTML | 📅 2024-11-03 - Python package for tokenization, sentence splitting, multi-word-tokenization, lemmatization, part-of-speech tagging and dependency parsing.
-* [nlp-uk](https://github.com/brown-uk/nlp_uk) ⭐ 81 | 🐛 2 | 🌐 Groovy | 📅 2026-11-30 — Tools for cleaning and normalizing texts, tokenization, lemmatization, POS, disambiguation
+* [pymorphy2](https://github.com/kmike/pymorphy2) ⭐ 1,177 | 🐛 86 | 🌐 Python | 📅 2024-06-26 + [pymorphy2-dicts-uk](https://pypi.org/project/pymorphy2-dicts-uk/) — POS tagger and lemmatizer
+* [NLP-Cube](https://github.com/adobe/NLP-Cube) ⭐ 565 | 🐛 4 | 🌐 HTML | 📅 2024-11-03 - Python package for tokenization, sentence splitting, multi-word-tokenization, lemmatization, part-of-speech tagging and dependency parsing.
+* [nlp-uk](https://github.com/brown-uk/nlp_uk) ⭐ 81 | 🐛 2 | 🌐 Groovy | 📅 2026-12-29 — Tools for cleaning and normalizing texts, tokenization, lemmatization, POS, disambiguation
 * [tree\_stem](https://github.com/amakukha/stemmers_ukrainian) ⭐ 30 | 🐛 1 | 🌐 Python | 📅 2022-11-22 — stemmer
 * [LanguageTool](https://languagetool.org/uk/) — grammar, style and spell checker
 * [Stanza](https://stanfordnlp.github.io/stanza/) — Python package for tokenization, multi-word-tokenization, lemmatization, POS, dependency parsing, NER
@@ -134,8 +134,8 @@ See [Helsinki-NLP/ UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) ⭐
 
 ### Word embeddings
 
-* [BPEmb: Subword Embeddings, includes Ukrainian](https://nlp.h-its.org/bpemb/) - easy to use with [Flair](https://github.com/flairNLP/flair/blob/master/resources/docs/embeddings/BYTE_PAIR_EMBEDDINGS.md) ⭐ 14,401 | 🐛 35 | 🌐 Python | 📅 2026-10-19
-* [Flair](https://github.com/flairNLP/flair/blob/master/resources/docs/embeddings/FLAIR_EMBEDDINGS.md) ⭐ 14,401 | 🐛 35 | 🌐 Python | 📅 2026-10-19 — [Ukrainian](https://huggingface.co/lang-uk/flair-uk-forward) added in 2022.
+* [BPEmb: Subword Embeddings, includes Ukrainian](https://nlp.h-its.org/bpemb/) - easy to use with [Flair](https://github.com/flairNLP/flair/blob/master/resources/docs/embeddings/BYTE_PAIR_EMBEDDINGS.md) ⭐ 14,411 | 🐛 39 | 🌐 Python | 📅 2026-10-19
+* [Flair](https://github.com/flairNLP/flair/blob/master/resources/docs/embeddings/FLAIR_EMBEDDINGS.md) ⭐ 14,411 | 🐛 39 | 🌐 Python | 📅 2026-10-19 — [Ukrainian](https://huggingface.co/lang-uk/flair-uk-forward) added in 2022.
 * fastText
   * [Older official fastText trained on Wiki](https://github.com/facebookresearch/fastText/blob/master/docs/pretrained-vectors.md) ⚠️ Archived — 294 languages, including Ukrainian.
   * [fastText\_multilingual](https://github.com/babylonhealth/fastText_multilingual) ⭐ 1,200 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2023-03-10 — 78 languages, aligned to the same vector space.
@@ -147,7 +147,7 @@ See [Helsinki-NLP/ UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) ⭐
 
 ### Other
 
-* [ukrainian-word-stress](https://github.com/lang-uk/ukrainian-word-stress) ⭐ 66 | 🐛 1 | 🌐 Python | 📅 2026-07-20 — adds word stress.
+* [ukrainian-word-stress](https://github.com/lang-uk/ukrainian-word-stress) ⭐ 69 | 🐛 2 | 🌐 Python | 📅 2026-07-20 — adds word stress.
 * [uk-punctcase](https://huggingface.co/ukr-models/uk-punctcase) — punctuation and case restoration model based on XLM-RoBERTa-Uk.
 * [punctuation\_uk\_bert](https://huggingface.co/dchaplinsky/punctuation_uk_bert) — another punctuation and case restoration model based on bert-base-multilingual-cased.
 
@@ -157,7 +157,7 @@ See [Helsinki-NLP/ UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) ⭐
 
 ## 5. Other resources and links
 
-* [egorsmkv / speech-recognition-uk](https://github.com/egorsmkv/speech-recognition-uk) ⭐ 444 | 🐛 11 | 🌐 Python | 📅 2025-09-12 — speech recognition and text-to-speech models and datasets
+* [egorsmkv / speech-recognition-uk](https://github.com/egorsmkv/speech-recognition-uk) ⭐ 452 | 🐛 13 | 🌐 Python | 📅 2025-09-12 — speech recognition and text-to-speech models and datasets
 * [Helsinki-NLP/ UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) ⭐ 41 | 🐛 1 | 📅 2022-04-27 — another collection of links to Ukrainian language tools.
 
 ## 6. Workshops and conferences
@@ -171,4 +171,4 @@ See [Helsinki-NLP/ UkrainianLT](https://github.com/Helsinki-NLP/UkrainianLT) ⭐
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
